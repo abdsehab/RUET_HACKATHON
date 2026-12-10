@@ -38,11 +38,10 @@ app = FastAPI(
     title="Night Watch — Byte City AI Hackathon",
     version="1.0.0",
     lifespan=lifespan,
-    docs_url=None,
-    redoc_url=None,
-    openapi_url=None,
+    docs_url="/docs",
+    redoc_url="/redoc",
+    openapi_url="/openapi.json",
 )
-
 
 @app.exception_handler(NightWatchError)
 async def night_watch_error_handler(
